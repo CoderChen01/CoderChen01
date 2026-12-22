@@ -1,1 +1,2 @@
-Building psychologically grounded, fine-grained, multimodal, efficient, evolving, full-duplex conversational AI for human emotion understanding.
+
+Building psychologically grounded, multimodal, evolving, self-correcting, full-duplex conversational AI attuned to subtle cues for emotion & well-being.
